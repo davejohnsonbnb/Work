@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "vp": {
   "Authors": {
    "won": 28,
@@ -225,7 +225,7 @@
    "fp": []
   },
   "Royal Vista": {
-   "won": 151,
+   "won": 152,
    "fp": [
     "1004.0|AIRCOVER|Daniel Siman|46191.0|Smoking - Carpet Burn|46192.0",
     "1004.0|AIRCOVER|Mohamed Haoua|46346.0|TV Unit|46349.0",
@@ -257,7 +257,6 @@
     "1512.0|AIRCOVER|Jishin Vm|46169.0|Smoking, Carpet and Curtain damage|46174.0",
     "1512.0|AIRCOVER|\u0639\u0644\u064a \u0627\u0644\u062a\u0645\u064a\u0645\u064a|46240.0|Smoking|46242.0",
     "1602.0|AIRCOVER|Mohammed Abderraouf Malouadjmi|46333.0|Smoking - Access Card - Dining Chair|46333.0",
-    "1801.0|AIRCOVER|46353.0|Dining Chair - Access Card|46354.0",
     "1801.0|AIRCOVER|Abdulaziz Alghamdi|46286.0|Smoking|46287.0",
     "1801.0|AIRCOVER|Arvydas Strankauskas|46347.0|Smoking|46349.0",
     "1801.0|AIRCOVER|Fadiah Khan|46245.0|Smoking, sofa upholstery|46247.0",
@@ -265,6 +264,7 @@
     "1801.0|AIRCOVER|Hazzaa Almulla|46187.0|Broken Bed - Sofa Damage - Stain|46190.0",
     "1801.0|AIRCOVER|Mohamed Alhashmi|46310.0|Smoking - Iron Stand|46312.0",
     "1801.0|AIRCOVER|Saju Oommen|46169.0|Smoking|46173.0",
+    "1801.0|AIRCOVER|Sery Niakate|46353.0|Dining Chair - Access Card|46355.0",
     "1802.0|AIRCOVER|Devvrat Periwal|46159.0|Smoking, Curtain damage|46160.0|1.05074974400003E14",
     "1908.0|AIRCOVER|Antar Nagi|46215.0|Coffee Table - Wallpaper - Cue Stick|46218.0",
     "1908.0|AIRCOVER|Iosif Fedorov|46272.0|access card|46272.0",
@@ -363,6 +363,7 @@
     "5106.0|AIRCOVER|Salah Aldhafeeri|46258.0|Smoking|46258.0",
     "5506.0|AIRCOVER|Abdulla Azzan Alkatheeri|46284.0|Smoking|46284.0",
     "5506.0|AIRCOVER|Eduarda De Souza Mendes|46268.0|Smoking, sofa stain, carpet|46268.0",
+    "5506.0|AIRCOVER|Johann Georg Stanggassinger|46355.0|Smoking - Access Card|46355.0",
     "5506.0|AIRCOVER|Laurent Peyrousere|46208.0|Smoking|46218.0",
     "5506.0|AIRCOVER|Nurul Farah Hana Razak|46258.0|Smoking|46258.0",
     "5506.0|AIRCOVER|Seif Eddine Ghebouli|46188.0|Smoke Odor - Carpet Burn|46189.0",
