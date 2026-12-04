@@ -14,9 +14,30 @@ from claims_engine import analyze, row_color
 GUESTY = {'EliteNest', 'Royal Vista'}
 
 def amt(s):
-    s = (s or '').replace(',', '').strip()
-    m = re.search(r'-?\d+\.?\d*', s)
-    return float(m.group()) if m else None
+    """Parse a money cell. Handles both English thousands separators (7,595)
+    and European decimal commas (8000,00) — stripping all commas blindly turns
+    8000,00 into 800000, a 100x error, so decide the separator by position."""
+    s = (s or '').strip().replace(' ', '')
+    if not s:
+        return None
+    m = re.search(r'-?[\d.,]+', s)
+    if not m:
+        return None
+    t = m.group()
+    if ',' in t and '.' in t:                 # both present: the later one is decimal
+        if t.rfind(',') > t.rfind('.'):
+            t = t.replace('.', '').replace(',', '.')
+        else:
+            t = t.replace(',', '')
+    elif ',' in t:
+        if re.search(r',\d{1,2}$', t):         # trailing ,d or ,dd -> decimal comma
+            t = t.replace(',', '.')
+        else:                                  # thousands separator
+            t = t.replace(',', '')
+    try:
+        return float(t)
+    except ValueError:
+        return None
 
 def identity(vals, hdr):
     """Stable per-claim key: non-empty cells EXCLUDING status/amount columns.

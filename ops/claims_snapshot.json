@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "vp": {
   "Authors": {
    "won": 28,
@@ -35,7 +35,7 @@
    ]
   },
   "Kensington": {
-   "won": 96,
+   "won": 97,
    "fp": [
     "1015.0|Claims Group|Airbnb|HMQ4BBE5BR|Genito Antonio|46251.0|46268.0|broken lamp, bedsheet stain",
     "1203.0|Claims Group|Airbnb|HMMCSR5PZY|Ahmed Almarzooqi|46179.0|46183.0|TV unit damaged|0",
@@ -95,6 +95,7 @@
     "3614.0|Claims Group|Airbnb|HMJDTX3QQ2|Hamda Salem|46207.0|46208.0|sofa stain|0",
     "3614.0|Claims Group|Airbnb|HMKBT5KT8W|Joseph Vokai|46218.0|46230.0|missing access card",
     "3614.0|Claims Group|Airbnb|HMPBRMEYRA|Abdulla alRemeithi|April 24-26|Staind Hand Towel",
+    "3614.0|Claims Group|Airbnb|HMZ43WATWD|Efekan Batur Bozel|46328.0|46330.0|2 missing access card",
     "3808.0|Cliams Group|HMHXMAQKJN|Abdullaj albaloushi|April 11 - 12|One bath towel and two hand towels stained",
     "4003.0|Claims Group|Airbnb|HMKAZBRNSK|Nare Nare|46152.0|46157.0|bath towel stain",
     "402.0|Claims Group|Airbnb|HMW48XBDZB|Silvia|46158.0|46165.0|stain 1 bath towel,1 hand towel",
@@ -136,7 +137,7 @@
    ]
   },
   "Utopix": {
-   "won": 26,
+   "won": 28,
    "fp": [
     "1203.0|OPS|Adam|(Check-Out Date: 12.03.2026)|broken bedside lamp|Link for the lamp is shared in the group",
     "1206.0|Cleaning Group|HM8ZH9R3KW|Sun Xia|Sep 3 \u2013 Oct 7|Saucepan Damage, cigarette smell (We were unable to rent out the apartment due to cig smell, proof in Cleaning Group), Damaged Freezer, Damaged curtain",
@@ -150,12 +151,14 @@
     "2405.0|Shine on|HMQYJ5ADSD|24 Feb - 2 Mar|Access Card",
     "2902.0|Ops|HM9B8T9XE3|Rizwan Akbar|Oct 26\u2009\u2013\u200928|Parking access card missing|Iqra",
     "2902.0|ShineOn|Satyaki Majumdar|April 4-20|missing 3 pillow cases, 1 hand towel and 1 bath mat stain",
+    "311.0|Cleaning Group|HM9EY25W3P|Maria Karki Dholi|Nov 7 \u2013 16|Stains on the Mattress|Hussain",
     "311.0|Cleaning ShineOn website|HME9Q4N9EE|Zayed Alkaabi|1 - 3 Aug",
     "311.0|OPS|John Chambers|Apr 12-21|1 access card missing|INVOICE IN OPS",
     "311.0|OPS|Sharjeel Ahmed|Apr 3-12|Bath mat / Duvet Cover / Bath Towel|INVOICE IN OPS",
     "4106.0|Cleaning group|HMMYXEYCJT|Tyriq|20-27 May|Broken lamp / Stained duvet cover and duvet / Missing Hand towel|Hussain",
     "4106.0|OPS/Airbnb Support|HM92BXYY9J|A. Mostafa|April 15 - 17|Took apartment keys with him.",
     "411.0|Cleaning Group|HMF948ZKWP|Rishan|Nov 8 \u2013 10|Distorted and damaged pillows and big damage on table ( table is sticky and damaged )|Hussain",
+    "411.0|Ops|HMFQ4XKZTQ|Aleksandra Kazartseva|Nov 1 \u2013 8|unaothorized late checkout/ Sinkhole Broken - 2 access card and one key missing|Hussain",
     "730.0|Cleaning group|HMPCHWFEWB|Nadim Khan|9 - 22 June|Stained Sofa",
     "804.0|Cleaning Group|HM3FCYFBNT|Dr Fady Takla|Sep 19 - 27|Shower head damage and door handle damage|Hussain",
     "804.0|Cleaning Group|HMCPQNFN2T|Rym Lakhal|Nov 6 - 12|stained on carpet and kitchen sink",
@@ -225,7 +228,7 @@
    "fp": []
   },
   "Royal Vista": {
-   "won": 153,
+   "won": 154,
    "fp": [
     "1004.0|AIRCOVER|Daniel Siman|46191.0|Smoking - Carpet Burn|46192.0",
     "1004.0|AIRCOVER|Mohamed Haoua|46346.0|TV Unit|46349.0",
@@ -379,7 +382,8 @@
     "6108.0|AIRCOVER|Rakan Aljuhani|46227.0|Smoking|46229.0",
     "6108.0|AIRCOVER|Saleha Alameri Alameri|46261.0|Carpet burn|46262.0",
     "6108.0|AIRCOVER|Saud Alkhudhair|46233.0|Smoking|46238.0",
-    "6108.0|AIRCOVER|Shaheen Alhammadi|46334.0|Bedside Table Lamp|46335.0"
+    "6108.0|AIRCOVER|Shaheen Alhammadi|46334.0|Bedside Table Lamp|46335.0",
+    "904.0|AIRCOVER|Anatole Abang|46358.0|Smoking - Sofa Stain - Carpet Stain - Balcony Sofa Stain - Duvet Cover Stain|46359.0"
    ]
   },
   "EliteNest": {
