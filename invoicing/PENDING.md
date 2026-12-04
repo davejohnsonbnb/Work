@@ -1,5 +1,14 @@
 # Open items — remind user at the start of the next working session
 
+## CONFIRM BEFORE CLOSING NOVEMBER (raised 2026-12-04)
+A. USD 25 Zoom payment — is it for Muneeb or Hassan?
+B. USD 100 paid to Mohsin Ahmed — confirm with Muneeb what it was for.
+C. Dave PKR 6,000 on 3 Dec — same as the ChatGPT PKR 6,000 expense, or separate? (avoid double count)
+D. Earlier-recorded items not in the 4 Dec re-list: Dave USD 6, USD 7.5, AED 37; Muneeb/other PKR 2,519. Real, or mistakes?
+E. Hassan — Hassan SH (500k) or Hassan (53k)? And "10. PKR on 13 Nov" recorded as 10,000.
+F. Muneeb's October balance PKR 74,354 — which account did he take it from?
+G. StayC November USD 8,208 — which account / currency did it land in?
+
 Last updated: 2026-11-21. User is back on desk Monday 2026-11-23 to close October.
 
 ## To close October
