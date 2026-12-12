@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "vp": {
   "Authors": {
    "won": 28,
@@ -35,7 +35,7 @@
    ]
   },
   "Kensington": {
-   "won": 97,
+   "won": 98,
    "fp": [
     "1015.0|Claims Group|Airbnb|HMQ4BBE5BR|Genito Antonio|46251.0|46268.0|broken lamp, bedsheet stain",
     "1203.0|Claims Group|Airbnb|HMMCSR5PZY|Ahmed Almarzooqi|46179.0|46183.0|TV unit damaged|0",
@@ -50,6 +50,7 @@
     "1708.0|Claims Group|Airbnb|HMDCB22ZB4|Shafeek|46158.0|46159.0|Towel stain",
     "1708.0|Claims Group|Airbnb|HMDCHSFQ8E|Abdulaziz Aljalali|May 8-10|2 bath math staine, 2 hand towel  staine ,2 bath towel staine",
     "2011.0|OPs Group|HMHKRP9CW9|20 jan to 27 jan|Smoking + Sofa stain|29th Jan",
+    "2103.0|Claims Group|Airbnb|HMSPE9S5DY|Lateef Agbaje|46333.0|46334.0|Sofa stain",
     "2315.0|Claims Group|Airbnb|HMZ8A2AABE|William Lane|46176.0|46182.0|One bath towel One hand towel stain",
     "2315.0|Claims Group|Airbnb|HMZQ89HDQF|Abdulkarim Jari B Aljahmi|46197.0|46201.0|duvet cover stain, one bath mat and one hand towel stain|1",
     "2403.0|Claims Group|Airbnb|HM4MREXNQ5|Mohammad Nour Alhassn|46286.0|46291.0|lost access card",
@@ -231,7 +232,7 @@
    "fp": []
   },
   "Royal Vista": {
-   "won": 156,
+   "won": 157,
    "fp": [
     "1004.0|AIRCOVER|Daniel Siman|46191.0|Smoking - Carpet Burn|46192.0",
     "1004.0|AIRCOVER|Mohamed Haoua|46346.0|TV Unit|46349.0",
@@ -247,6 +248,7 @@
     "1105.0|AIRCOVER|\u0414\u043c\u0438\u0442\u0440\u0438\u0439 \u041b\u0438\u0441\u043e\u0432\u043e\u0439|46176.0|Smoking|46184.0",
     "1106.0|AIRCOVER|Mahmudul Hassan|46227.0|Smoking|46229.0",
     "1106.0|AIRCOVER|Mazen Gahz|46249.0|Smoking, carpet damage|46252.0",
+    "1106.0|AIRCOVER|Mohamed Alameri|46367.0|Smoking|46367.0",
     "1106.0|AIRCOVER|Oleksii Shpak|46323.0|Access Cards|46323.0",
     "1106.0|AIRCOVER|Ramu Guru Rajesh|46286.0|Smoking|46287.0",
     "118.0|AIRCOVER|Manuel Blau|46218.0|TV Unit|46222.0",
