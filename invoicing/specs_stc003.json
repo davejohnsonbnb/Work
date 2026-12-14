@@ -1,0 +1,7 @@
+[{"no":"STC003","client":"StayC Group","addr":["Soenenspark 1, 9051 Gent,","Belgium","VAT: BE0792754175"],
+  "date":"12/14/2026","ccy":"USD","period":"7 December 2026 to 7 January 2027","tax_col":true,
+  "eur_rate":0.926923,"rate_date":"14 Dec 2026",
+  "footnote":"Zero-rated (VAT @ 0%). Primary currency USD; EUR shown for reference at the rate above.",
+  "lines":[{"title":"E-Services — StayC","tax":"ZR","qty":1,"rate":3000,"amount":3000},
+           {"title":"E-Services — StayC Organisation","tax":"ZR","qty":1,"rate":2568,"amount":2568},
+           {"title":"E-Services — A Stay","tax":"ZR","qty":1,"rate":2640,"amount":2640}]}]
