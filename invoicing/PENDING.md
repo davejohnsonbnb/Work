@@ -10,6 +10,14 @@ B. USD 100 paid to Mohsin Ahmed — confirm with Muneeb what it was for.
 AED 37 and Muneeb PKR 2,519 are real; "Hassan" = Hassan SH (CEO); Muneeb's Oct balance 74,354
 taken from Wise; StayC Nov landed in Wise.)
 
+## December 2026 invoices (all SENT 14 Dec; not yet in sheet — no December tab)
+RV003 8,000 · KHH003 4,500 (5,000 − 500 fines; pay to Blue Breeze WIO) · IST003 3,300 · MKB003 3,900
+(USD 816 auto to Ahmed's Fanbasis, Wise link AED 903.24) · NOYA003 3,000 · UTX003 3,000 · BBH003 2,100
+= AED 27,800 · STC003 USD 8,208 (EUR ref 0.926923).
+
+## November salaries still unpaid (as of 14 Dec)
+Muneeb 314,881 · Hassan SH 441,688 (paying 15 Dec) · Ahmed K 271,520.
+
 ## Waiting on money
 - Royal Vista RV002 (AED 7,000) — not yet paid.
 - Blue Breeze to send AED 8,200 as USDT (KHH 4,700 + Authors 2,000 + BBH002 1,500) — record PKR on conversion.
