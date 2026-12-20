@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "vp": {
   "Authors": {
    "won": 28,
@@ -138,7 +138,7 @@
    ]
   },
   "Utopix": {
-   "won": 32,
+   "won": 33,
    "fp": [
     "1203.0|OPS|Adam|(Check-Out Date: 12.03.2026)|broken bedside lamp|Link for the lamp is shared in the group",
     "1206.0|Cleaning Group|HM8ZH9R3KW|Sun Xia|Sep 3 \u2013 Oct 7|Saucepan Damage, cigarette smell (We were unable to rent out the apartment due to cig smell, proof in Cleaning Group), Damaged Freezer, Damaged curtain",
@@ -171,13 +171,15 @@
     "804.0|Ops|HMH22XHT9P|Moaath Abdelhakim|Nov 24\u2009\u2013\u200926|stains on Mattress protector, pillow covers, carpet, No pillow protector",
     "821.0|Cleaning Group|HMCC2Q2EJE|Pauline Eugene Diasi|24 - 26 Oct|duvet, mattress, towels stain",
     "821.0|Cleaning group|HMBCXFCKFF|Nilu Sharma|26-31 May|Broken Sofa Bed|Cleaning group|HMBCXFCKFF|Nilu Sharma|26-31 May|Broken Sofa Bed|7560.0|Involved bnb, additional proofs sent|Hussain",
+    "821.0|OPS|HME42K5FDJ|Mayank nahar|Nov 19 \u2013 27|1 access card misplacesd",
     "821.0|OPS|Rishab Rishab|Apr 5 - 11|Hand Towel / Bath Mat|INVOICE IN OPS"
    ]
   },
   "Noya Living": {
-   "won": 2,
+   "won": 3,
    "fp": [
     "Apt 105|Inch Perfect|HMTKZHRH3K|Khalid Aljunaibi|Nov 25 \u2013 26|Curtain and curtain holder damage|Tashfeen",
+    "Building 1, Apt 329|Inch Perfect|HMRDK4ZPKC|Ali Alharmoodi|Dec 3 \u2013 4|bedroom carpet stain|Tashfeen",
     "Building 6, Apt 105|Inch Perfect|HM5FB9JXQX|Refai|Nov 26 \u2013 27|Access card missing"
    ]
   },
