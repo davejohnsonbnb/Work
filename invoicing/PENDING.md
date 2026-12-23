@@ -12,8 +12,8 @@ taken from Wise; StayC Nov landed in Wise.)
 
 ## December 2026 invoices (all SENT 14 Dec; not yet in sheet — no December tab)
 RV003 8,000 · KHH003 4,500 (5,000 − 500 fines; pay to Blue Breeze WIO) · IST003 3,300 · MKB003 3,900
-(USD 816 auto to Ahmed's Fanbasis, Wise link AED 903.24) · NOYA003 3,000 · UTX003 3,000 · BBH003 2,100
-= AED 27,800 · STC003 USD 8,208 (EUR ref 0.926923).
+(USD 816 auto to Ahmed's Fanbasis, Wise link AED 903.24) · NOYA003 3,000 · UTX003 3,000 · BBH003 1,500 (reissued, 5 units)
+= AED 27,200 · STC003 USD 8,208 (EUR ref 0.926923).
 
 ## November salaries still unpaid (as of 14 Dec)
 Muneeb 314,881 · Hassan SH 441,688 (paying 15 Dec) · Ahmed K 271,520.

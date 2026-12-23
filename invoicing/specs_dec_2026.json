@@ -1,24 +1,132 @@
 [
- {"no":"RV003","client":"Royal Vista Vacations Homes Co L.L.C","addr":["Churchill Tower, Office 508,","Business Bay, Dubai, UAE"],
-  "date":"12/14/2026","ccy":"AED","period":"1 December 2026 to 31 December 2026",
-  "lines":[{"title":"Virtual Assistants Service","qty":40,"rate":200,"amount":8000}]},
- {"no":"KHH003","client":"Kensington Holiday Homes Rental LLC","addr":["Al Wasl, Dubai, UAE"],
-  "date":"12/14/2026","ccy":"AED","period":"1 December 2026 to 31 December 2026",
-  "lines":[{"title":"E-Services","sub":"Property management (flat rate, up to 80 listings; 40 listings this period) — invoice for the period 1 December 2026 to 31 December 2026","amount":5000}]},
- {"no":"IST003","client":"The IST Company FZE - LLC","addr":["Business Centre, Sharjah Publishing","City Free Zone, UAE"],
-  "date":"12/14/2026","ccy":"AED","period":"1 December 2026 to 31 December 2026",
-  "lines":[{"title":"Virtual Assistants Service","qty":11,"rate":300,"amount":3300}]},
- {"no":"MKB003","client":"MKB LIVING Holiday Homes L.L.C.","addr":["Al Khabeesi bldg, plot 128-246-9,","Dubai, UAE"],
-  "date":"12/14/2026","ccy":"AED","period":"17 December 2026 to 16 January 2027",
-  "lines":[{"title":"E-Services","qty":13,"rate":300,"amount":3900}]},
- {"no":"NOYA003","client":"Noya Living Vacation Homes -LLC","addr":[],
-  "date":"12/14/2026","ccy":"AED","period":"7 December 2026 to 7 January 2027",
-  "lines":[{"title":"E-Services","qty":7,"rate":300,"amount":2100},
-           {"title":"Minimum monthly retainer top-up (to AED 3,000)","sub":"","amount":900}]},
- {"no":"UTX003","client":"Utopix Holiday Home LLC","addr":[],
-  "date":"12/14/2026","ccy":"AED","period":"1 December 2026 to 31 December 2026",
-  "lines":[{"title":"E-Services","qty":10,"rate":300,"amount":3000}]},
- {"no":"BBH003","client":"BLUE BREEZE HOLIDAY HOMES L.L.C","addr":["Mashreq Globe HQ, Umminiyat Street,","Downtown Burj Khalifa Community, Dubai"],
-  "date":"12/14/2026","ccy":"AED","period":"1 December 2026 to 31 December 2026",
-  "lines":[{"title":"E-Services","qty":7,"rate":300,"amount":2100}]}
+ {
+  "no": "RV003",
+  "client": "Royal Vista Vacations Homes Co L.L.C",
+  "addr": [
+   "Churchill Tower, Office 508,",
+   "Business Bay, Dubai, UAE"
+  ],
+  "date": "12/14/2026",
+  "ccy": "AED",
+  "period": "1 December 2026 to 31 December 2026",
+  "lines": [
+   {
+    "title": "Virtual Assistants Service",
+    "qty": 40,
+    "rate": 200,
+    "amount": 8000
+   }
+  ]
+ },
+ {
+  "no": "KHH003",
+  "client": "Kensington Holiday Homes Rental LLC",
+  "addr": [
+   "Al Wasl, Dubai, UAE"
+  ],
+  "date": "12/14/2026",
+  "ccy": "AED",
+  "period": "1 December 2026 to 31 December 2026",
+  "lines": [
+   {
+    "title": "E-Services",
+    "sub": "Property management (flat rate, up to 80 listings; 40 listings this period) — invoice for the period 1 December 2026 to 31 December 2026",
+    "amount": 5000
+   }
+  ]
+ },
+ {
+  "no": "IST003",
+  "client": "The IST Company FZE - LLC",
+  "addr": [
+   "Business Centre, Sharjah Publishing",
+   "City Free Zone, UAE"
+  ],
+  "date": "12/14/2026",
+  "ccy": "AED",
+  "period": "1 December 2026 to 31 December 2026",
+  "lines": [
+   {
+    "title": "Virtual Assistants Service",
+    "qty": 11,
+    "rate": 300,
+    "amount": 3300
+   }
+  ]
+ },
+ {
+  "no": "MKB003",
+  "client": "MKB LIVING Holiday Homes L.L.C.",
+  "addr": [
+   "Al Khabeesi bldg, plot 128-246-9,",
+   "Dubai, UAE"
+  ],
+  "date": "12/14/2026",
+  "ccy": "AED",
+  "period": "17 December 2026 to 16 January 2027",
+  "lines": [
+   {
+    "title": "E-Services",
+    "qty": 13,
+    "rate": 300,
+    "amount": 3900
+   }
+  ]
+ },
+ {
+  "no": "NOYA003",
+  "client": "Noya Living Vacation Homes -LLC",
+  "addr": [],
+  "date": "12/14/2026",
+  "ccy": "AED",
+  "period": "7 December 2026 to 7 January 2027",
+  "lines": [
+   {
+    "title": "E-Services",
+    "qty": 7,
+    "rate": 300,
+    "amount": 2100
+   },
+   {
+    "title": "Minimum monthly retainer top-up (to AED 3,000)",
+    "sub": "",
+    "amount": 900
+   }
+  ]
+ },
+ {
+  "no": "UTX003",
+  "client": "Utopix Holiday Home LLC",
+  "addr": [],
+  "date": "12/14/2026",
+  "ccy": "AED",
+  "period": "1 December 2026 to 31 December 2026",
+  "lines": [
+   {
+    "title": "E-Services",
+    "qty": 10,
+    "rate": 300,
+    "amount": 3000
+   }
+  ]
+ },
+ {
+  "no": "BBH003",
+  "client": "BLUE BREEZE HOLIDAY HOMES L.L.C",
+  "addr": [
+   "Mashreq Globe HQ, Umminiyat Street,",
+   "Downtown Burj Khalifa Community, Dubai"
+  ],
+  "date": "12/14/2026",
+  "ccy": "AED",
+  "period": "1 December 2026 to 31 December 2026",
+  "lines": [
+   {
+    "title": "E-Services",
+    "qty": 5,
+    "rate": 300,
+    "amount": 1500
+   }
+  ]
+ }
 ]

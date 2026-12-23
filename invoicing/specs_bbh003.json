@@ -1,0 +1,21 @@
+[
+ {
+  "no": "BBH003",
+  "client": "BLUE BREEZE HOLIDAY HOMES L.L.C",
+  "addr": [
+   "Mashreq Globe HQ, Umminiyat Street,",
+   "Downtown Burj Khalifa Community, Dubai"
+  ],
+  "date": "12/14/2026",
+  "ccy": "AED",
+  "period": "1 December 2026 to 31 December 2026",
+  "lines": [
+   {
+    "title": "E-Services",
+    "qty": 5,
+    "rate": 300,
+    "amount": 1500
+   }
+  ]
+ }
+]
